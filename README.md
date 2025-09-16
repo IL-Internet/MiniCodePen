@@ -1,3 +1,21 @@
+Demo [MiniCodePen](https://il-internet.github.io/MiniCodePen/)
+---
+
+How i got it:
+---
+
+**Prompt**
+
+> Code for a convenient web interface, (written in a single HTML file), that will allow me to paste markdown code into MD file and preview it like it would be on github (similar to CodePen - but for md).
+> 
+> Highlights:
+> 
+> More user experience, less multiple tools.
+> 
+> The important part is making sure the file just interprets and runs perfectly - not for editing or live viewing, although it's worth including that.
+
+**Response `Model: gemini-2.5-pro`**
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
